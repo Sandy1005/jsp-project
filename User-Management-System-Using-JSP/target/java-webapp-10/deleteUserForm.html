@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete User</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        .container{
+
+            width:400px;
+            margin:80px auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0px 0px 15px rgba(0,0,0,0.2);
+
+        }
+
+        h2{
+
+            text-align:center;
+            color:#dc3545;
+            margin-bottom:25px;
+
+        }
+
+        label{
+
+            font-weight:bold;
+
+        }
+
+        input[type=number]{
+
+            width:100%;
+            padding:10px;
+            margin-top:6px;
+            margin-bottom:20px;
+            border:1px solid #ccc;
+            border-radius:5px;
+            font-size:15px;
+
+        }
+
+        input[type=submit]{
+
+            width:100%;
+            padding:12px;
+            background:#dc3545;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+            cursor:pointer;
+
+        }
+
+        input[type=submit]:hover{
+
+            background:#bb2d3b;
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Delete User</h2>
+
+    <form action="deleteUser.jsp" method="post">
+
+        <label>User ID</label>
+        <input type="number"
+               name="userId"
+               placeholder="Enter User ID"
+               required>
+
+        <input type="submit" value="Delete User">
+
+    </form>
+
+</div>
+
+</body>
+</html>
